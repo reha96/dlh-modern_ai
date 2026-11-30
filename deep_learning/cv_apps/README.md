@@ -183,6 +183,6 @@ returning one `{conf, iou, map50, map50_95}` record per combination.
 ## Resources
 
 - Project resource summaries (24 sources): [`RESOURCES.md`](RESOURCES.md)
-- [Utralytics — Data augmentation guide](https://docs.ultralytics.com/guides/yolo-data-augmentation)
+- [Ultralytics — Data augmentation guide](https://docs.ultralytics.com/guides/yolo-data-augmentation)
 - [Ultralytics — Model training](https://docs.ultralytics.com/modes/train)
 - [Ultralytics — Hyperparameter tuning](https://docs.ultralytics.com/guides/hyperparameter-tuning)
