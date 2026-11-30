@@ -226,3 +226,13 @@ auto-captions.
   to see how machines learn from data to solve real tasks. Consider for
   bridging the CNN chapters to end-to-end pipelines and deployment notes;
   not yet vetted for intranet use.
+
+## NotebookLM mirror
+
+- **DS-PT 3675 CV Architectures**
+  https://notebook.google.com/notebook/ab6e9428-b5f6-4785-a601-1c5fdd600c30
+  (ID `ab6e9428-b5f6-4785-a601-1c5fdd600c30`) ↔ intranet project **3675**.
+  Created 2026-11-30 with the 18 Read-or-watch/Reference URLs above (2
+  YouTube + 8 arXiv + 6 web pages + 2 adamharley visualizations). The
+  Géron-based "ML books" notebook (`9e3bcac0-…`) stays a separate
+  book-level source.
