@@ -199,3 +199,12 @@ A compact article contrasting the two transfer techniques by how much of the pre
 - GlobalAveragePooling2D — parameter-free spatial collapse from (7, 7, 1280) to a 1280-vector.
 - include_top=False — drops the 1000-class ImageNet head so a custom classifier can be attached.
 - Validation split — trailing fraction of NumPy data, taken before shuffling; unavailable for Dataset objects.
+
+## NotebookLM mirror
+
+- **DS-PT 3655 Transfer Learning for Computer Vision**
+  https://notebook.google.com/notebook/963ca0b8-0402-40fa-b6ad-dd07ec7c76af
+  (ID `963ca0b8-0402-40fa-b6ad-dd07ec7c76af`) ↔ intranet project **3655**.
+  Created 2026-11-30 with all 17 sources above (5 YouTube + 12 web pages;
+  arXiv/Medium label mismatches recorded above are uploaded under their
+  real destination titles). Title convention: `DS-PT <project_id> <Name>`.
