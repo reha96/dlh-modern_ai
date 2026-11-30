@@ -6,7 +6,12 @@ from sklearn import preprocessing
 
 
 def Standardize(X):
-    """
-    function to standardize
+    """Standardize tabular data with Scikit-learn.
+
+    Arguments:
+        X (numpy.ndarray): tabular data of shape (n_samples, n_features)
+
+    Returns:
+        numpy.ndarray: standardized data with the same shape as X
     """
     return preprocessing.scale(X, axis=0)
