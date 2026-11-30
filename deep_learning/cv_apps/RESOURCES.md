@@ -424,3 +424,12 @@ after download; no summary applicable.
 - Mosaic — 4-image composite augmentation; close it before training ends.
 - `model.tune()` — genetic hyperparameter search saving best.yaml + best.pt.
 - conf vs iou at inference — detection gate vs NMS dedup strictness.
+
+## NotebookLM mirror
+
+- **DS-PT 3715 CV Applications**
+  https://notebook.google.com/notebook/0b7721db-7422-4fa1-bfb9-640ad1295351
+  (ID `0b7721db-7422-4fa1-bfb9-640ad1295351`) ↔ intranet project **3715**.
+  Created 2026-11-30 with the 24 web sources listed above (YOLO /
+  Albumentations / segmentation references + Feynman extra); the intranet
+  project link is a self-reference and was excluded.
