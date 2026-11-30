@@ -39,6 +39,9 @@ def train_with_augmentation(data, model_path="yolov8n.pt", epochs=100,
     if albumentations_transforms is not None:
         # custom Albumentations take precedence over YOLO built-ins
         train_kwargs["augmentations"] = albumentations_transforms
+    elif yolo_aug_params:
+        # native YOLO augmentation parameters override the defaults
+        train_kwargs.update(yolo_aug_params)
     elif augmentation is False:
         # global switch off: disable every configurable augmentation
         train_kwargs.update({
@@ -52,9 +55,6 @@ def train_with_augmentation(data, model_path="yolov8n.pt", epochs=100,
             "erasing": 0.0,
             "auto_augment": None,
         })
-    if yolo_aug_params:
-        # native YOLO augmentation parameters override the defaults
-        train_kwargs.update(yolo_aug_params)
 
     model = YOLO(model_path)
     model.train(**train_kwargs)
