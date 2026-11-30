@@ -1,8 +1,5 @@
 #!/usr/bin/env python3
 """Custom Albumentations augmentation for detection boxes."""
-
-import random
-
 import albumentations as A
 import numpy as np
 
@@ -10,13 +7,14 @@ import numpy as np
 def custom_aug(image, bboxes, labels):
     """Apply motion blur plus one elastic/optical distortion to an image.
 
-    Args:
-        image: RGB image as a numpy array.
-        bboxes: boxes in Pascal VOC pixel format ([x1, y1, x2, y2]).
-        labels: class id per box.
+    Arguments:
+        image (np.ndarray): input image.
+        bboxes (list): bounding boxes in Pascal VOC format.
+        labels (list): class labels corresponding to each box.
 
     Returns:
-        Tuple of augmented image array, boxes array and labels list.
+        Tuple of augmented image np.ndarray, augmented bounding boxes
+        np.ndarray and labels list.
     """
     # tolerate None, scalar labels and flat single-box inputs
     if bboxes is None:
@@ -35,9 +33,6 @@ def custom_aug(image, bboxes, labels):
     if len(boxes_in) == 4 and all(
             isinstance(v, (int, float, np.generic)) for v in boxes_in):
         boxes_in = [boxes_in]
-    # seed 42 inside the call so repeats are identical
-    random.seed(42)
-    np.random.seed(42)
     transform = A.Compose(
         [
             A.MotionBlur(blur_limit=5, p=0.9),
@@ -53,14 +48,6 @@ def custom_aug(image, bboxes, labels):
             format="pascal_voc", label_fields=["labels"]),
         seed=42,
     )
-    # Compose(seed=...) clones one seed into each child, and gates
-    # read py_random, so Random(42) -> 0.6394 fails every p-gate:
-    # nothing ever applies. Global random/np seeds are ignored by
-    # Compose, so give each child its own 42-based stream (OneOf
-    # spreads its seed to its kids).
-    for index, child in enumerate(transform.transforms):
-        child.set_random_seed(42 + index)
-    # image and boxes move together through one call
     out = transform(image=image, bboxes=boxes_in, labels=labels_in)
     # albumentations casts int label lists to float; restore ints
     out_labels = list(out["labels"])
@@ -78,7 +65,6 @@ def custom_aug(image, bboxes, labels):
             else:
                 fixed.append(v)
         out_labels = fixed
-    # fixed array/list return types, valid even with zero boxes
     return (
         np.asarray(out["image"]),
         np.array(out["bboxes"], dtype=np.float32).reshape(-1, 4),
