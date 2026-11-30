@@ -129,3 +129,24 @@ Append new lessons here as they are learned; the file is meant to grow.
   need the local gateway — down today (`curl` 000, only open-notebook/
   surrealdb containers up), so hybrid `search` fails fast, vector `search`
   and `ask` time out. Check gateway before relying on DeepTutor answers.
+- 2026-11-30: **intranet scoring (user-confirmed): a task finished outside the
+  deadline window shown on the website is capped at 70% per task**
+  (e.g. 4.2/6, 7.7/11) even with every checker green — 70% is the
+  late-completion ceiling, not a missing checker chunk. Within-deadline
+  completion reaches 100% (e.g. web_scraping tasks at 12/12). So for late
+  projects "complete" == all automated checks green == 70%; don't chase the
+  missing 30%.
+- 2026-11-30: some tasks are flagged as needing review by others (QA review)
+  and cannot be completed solo — skip them in automated sprints and track
+  them separately (review swaps with peers/tutors).
+- 2026-11-30: "Run the correction" on a project page runs the automated
+  checker inline (`.correction-request-timeline` shows per-check pass/fail,
+  with the checker command output) and the per-task score refreshes right
+  after. Only the first task's button is visible; tasks 2+ need a JS click
+  (`button.click()` works on hidden buttons). Checker reads GitHub repo
+  `dlh-modern_ai` — push before running.
+- 2026-11-30: the checker counts the executable bit: task files must be
+  `chmod +x`. `my-venv` was recreated at repo root with the project's
+  pinned versions from the intranet Requirements table (py3.11 via uv;
+  numpy 2.0.2, scikit-learn 1.6.1, pycodestyle 2.14.0) — prefer per-project
+  pins over the older contract numbers when they differ.
