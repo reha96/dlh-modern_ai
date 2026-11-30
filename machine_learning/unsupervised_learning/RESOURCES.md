@@ -178,6 +178,11 @@ reviewed; `gist` = destination verified but page not fetched; `paywall-risk`
 
 ## NotebookLM mirror
 
-- pending — notebook to be created as `unsupervised_learning (3699)` (see
-  `dlh-machine_learning/RESOURCE_INGESTION.md` § Gemini notebook mirror);
-  URL/ID recorded here on completion.
+- **DS-PT 3699 Unsupervised Learning**
+  https://notebook.google.com/notebook/480900a5-62a8-427c-9a6d-043bc4d8eb9c
+  (ID `480900a5-62a8-427c-9a6d-043bc4d8eb9c`) ↔ intranet project **3699**.
+  Verified 2026-10-15 notebook pre-existed (36 sources) covering 32/33
+  sources above (incl. the project spec upload; Medium/TDS items uploaded
+  as markdown). Topped up 2026-11-30 with the one missing source, Medium
+  "Clustering and PCA from Sklearn" — 37 sources. Title convention observed
+  in the notebook list: `DS-PT <project_id> <Name>`.
