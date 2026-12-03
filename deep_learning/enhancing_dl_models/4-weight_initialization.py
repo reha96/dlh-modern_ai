@@ -1,0 +1,31 @@
+#!/usr/bin/env python3
+"""Builds a model whose weight initializer matches its activation."""
+from tensorflow import keras as K
+
+
+def build_model_initializer_by_activation(input_dim, hidden_units,
+                                          activation):
+    """Build a one-hidden-layer model with a matched initializer.
+
+    Args:
+        input_dim: the number of input features.
+        hidden_units: the number of neurons in the hidden layer.
+        activation: the hidden activation - 'sigmoid', 'tanh', 'relu'
+            or 'leaky_relu'.
+
+    Returns:
+        The Keras model with the described architecture.
+    """
+    # sigmoid/tanh saturate symmetrically: Glorot keeps their variance
+    # stable, while relu-family activations need He's larger scale
+    if activation in ('sigmoid', 'tanh'):
+        initializer = K.initializers.GlorotUniform()
+    else:
+        initializer = K.initializers.HeNormal()
+
+    model = K.Sequential()
+    model.add(K.Input(shape=(input_dim,)))
+    model.add(K.layers.Dense(hidden_units, activation=activation,
+                             kernel_initializer=initializer))
+    model.add(K.layers.Dense(10, activation='softmax'))
+    return model
