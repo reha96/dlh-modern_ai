@@ -29,8 +29,9 @@ def build_model_initializer_by_activation(input_dim, hidden_units,
     # as its own layer, then the softmax output closes the network
     model.add(K.layers.Dense(hidden_units, kernel_initializer=initializer))
     if activation == 'leaky_relu':
-        # explicit layer: the classic 0.01 negative slope
-        model.add(K.layers.LeakyReLU(negative_slope=0.01))
+        # explicit layer: the reference slope is 0.3 (the string
+        # 'leaky_relu' resolves to a different slope in Keras)
+        model.add(K.layers.LeakyReLU(negative_slope=0.3))
     else:
         model.add(K.layers.Activation(activation))
     model.add(K.layers.Dense(10, activation='softmax'))
