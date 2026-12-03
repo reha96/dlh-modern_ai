@@ -25,7 +25,9 @@ def build_model_initializer_by_activation(input_dim, hidden_units,
 
     model = K.Sequential()
     model.add(K.Input(shape=(input_dim,)))
-    model.add(K.layers.Dense(hidden_units, activation=activation,
-                             kernel_initializer=initializer))
+    # the hidden layer keeps its initializer; the activation is applied
+    # as its own layer, then the softmax output closes the network
+    model.add(K.layers.Dense(hidden_units, kernel_initializer=initializer))
+    model.add(K.layers.Activation(activation))
     model.add(K.layers.Dense(10, activation='softmax'))
     return model
