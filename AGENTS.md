@@ -150,3 +150,14 @@ Append new lessons here as they are learned; the file is meant to grow.
   pinned versions from the intranet Requirements table (py3.11 via uv;
   numpy 2.0.2, scikit-learn 1.6.1, pycodestyle 2.14.0) — prefer per-project
   pins over the older contract numbers when they differ.
+- 2026-12-03: checker mains often build SEVERAL models inside one seeded
+  stream (`set_seed(0)` once, then loop) — the Nth model's initial weights
+  depend on everything before it. To calibrate against byte-exact expected
+  curves, replicate the FULL stream locally, not one model per seed reset.
+- 2026-12-03: `layers.Activation('leaky_relu')` resolves to slope 0.2 in
+  TF 2.19's Keras while `layers.LeakyReLU()` defaults to 0.3 — when a
+  checker's expected curve disagrees, pin `negative_slope` explicitly.
+- 2026-12-03: mandatory-README checks cascade: a missing README.md in a
+  new project folder fails every check of task 0 (including pycodestyle
+  and doc checks with empty details). Create the README before the first
+  correction run.
