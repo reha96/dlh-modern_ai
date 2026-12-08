@@ -92,5 +92,10 @@ one sentence. Status markers: `summary` = page content reviewed;
 
 ## NotebookLM mirror
 
-- pending — notebook `DS-PT 3603 Introduction to NLP`; verification +
-  URL/ID recorded on the top-up pass.
+- **DS-PT 3603 Introduction to NLP**
+  https://notebook.google.com/notebook/9aab409f-0912-4449-8fb6-f4c4a88a0ef8
+  (ID `9aab409f-0912-4449-8fb6-f4c4a88a0ef8`) ↔ intranet project **3603**.
+  Created 2026-12-08 with the 22 spec sources above plus the project
+  `README.md` uploaded as a source (23 sources). Note: the three
+  towardsdatascience.com imports show fetch warnings (paywall) but are
+  listed.

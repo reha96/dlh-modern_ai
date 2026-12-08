@@ -161,3 +161,11 @@ Append new lessons here as they are learned; the file is meant to grow.
   new project folder fails every check of task 0 (including pycodestyle
   and doc checks with empty details). Create the README before the first
   correction run.
+- 2026-12-08: "Imports: X" lines in task specs are ENFORCED contracts — a
+  checker can reject anything but the literal import shown (task 9/10 of
+  3603 required exactly `import sklearn`, so `from sklearn... import`
+  failed and cascaded into every later check). Use fully-qualified
+  attribute access instead.
+- 2026-12-08: when a spec input example preserves casing ('This', 'IS')
+  but the expected output drops them as stopwords, the filter must match
+  case-insensitively while returning tokens in their original casing.
