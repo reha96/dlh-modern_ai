@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Bag-of-Words feature extraction for a preprocessed corpus."""
-from sklearn.feature_extraction.text import CountVectorizer
+import sklearn
 
 
 def bag_of_words(corpus_tokens, max_features=5000, ngram_range=(1, 2),
@@ -23,7 +23,7 @@ def bag_of_words(corpus_tokens, max_features=5000, ngram_range=(1, 2),
     docs = [' '.join(tokens) for tokens in corpus_tokens]
 
     # tokens are already lowercased by the pipeline
-    vectorizer = CountVectorizer(
+    vectorizer = sklearn.feature_extraction.text.CountVectorizer(
         tokenizer=str.split,
         lowercase=False,
         token_pattern=None,

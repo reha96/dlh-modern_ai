@@ -21,10 +21,11 @@ def remove_stopwords(tokens, language="english",
         return []
 
     # load the stopword list and adapt it to the spam/ham context
+    # (matched case-insensitively, original casing is preserved)
     stop_words = set(nltk.corpus.stopwords.words(language))
     if extra_words:
-        stop_words |= set(extra_words)
+        stop_words |= {word.lower() for word in extra_words}
     if keep_words:
-        stop_words -= set(keep_words)
+        stop_words -= {word.lower() for word in keep_words}
 
-    return [token for token in tokens if token not in stop_words]
+    return [token for token in tokens if token.lower() not in stop_words]

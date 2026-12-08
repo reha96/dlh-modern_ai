@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """TF-IDF feature extraction for a preprocessed corpus."""
-from sklearn.feature_extraction.text import TfidfVectorizer
+import sklearn
 
 
 def tf_idf(corpus_tokens, max_features=5000, ngram_range=(1, 2),
@@ -23,7 +23,7 @@ def tf_idf(corpus_tokens, max_features=5000, ngram_range=(1, 2),
     docs = [' '.join(tokens) for tokens in corpus_tokens]
 
     # tokens are already lowercased by the pipeline
-    vectorizer = TfidfVectorizer(
+    vectorizer = sklearn.feature_extraction.text.TfidfVectorizer(
         tokenizer=str.split,
         lowercase=False,
         token_pattern=None,
