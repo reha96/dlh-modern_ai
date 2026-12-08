@@ -1,6 +1,6 @@
 # Resources — Large Language Models (LLMs)
 
-Ingested 2026-12-08 from the intranet project page (3601). 43 unique
+Ingested 2026-12-08 from the intranet project page (3601). 45 unique
 rltoken links resolved in the authenticated Playwright context; labels
 matched destinations ("Masked language modeling" appears twice in the
 spec: once as a blog-style explainer and once as the HF docs page).
@@ -154,5 +154,8 @@ outputs byte-exactly (RoBERTa logits and top-k predictions).
 
 ## NotebookLM mirror
 
-- pending — notebook `DS-PT 3601 Large Language Models (LLMs)`;
-  verification + URL/ID recorded on the top-up pass.
+- **DS-PT 3601 Large Language Models (LLMs)**
+  https://notebook.google.com/notebook/47c38cb9-262c-426a-b190-8a6ab3b8e047
+  (ID `47c38cb9-262c-426a-b190-8a6ab3b8e047`) ↔ intranet project **3601**.
+  Created 2026-12-08 with the 45 spec sources above plus the project
+  `README.md` uploaded as a source (46 sources).
