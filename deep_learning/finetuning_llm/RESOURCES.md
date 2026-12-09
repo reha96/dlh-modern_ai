@@ -103,5 +103,9 @@ fields).
 
 ## NotebookLM mirror
 
-- pending — notebook `DS-PT 3689 Fine-Tuning Large Language Models`;
-  verification + URL/ID recorded on the top-up pass.
+- **DS-PT 3689 Fine-Tuning Large Language Models**
+  https://notebook.google.com/notebook/421e0358-74f9-4ab0-b137-01810d7a8346
+  (ID `421e0358-74f9-4ab0-b137-01810d7a8346`) ↔ intranet project **3689**.
+  Created 2026-12-09 with the 32 unique spec source URLs (35 links, 3
+  shared base pages dedupe) plus the project `README.md` uploaded as a
+  source (33 sources).
