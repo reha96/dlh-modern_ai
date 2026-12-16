@@ -176,6 +176,24 @@ reviewed; `gist` = destination verified but page not fetched; `paywall-risk`
 - **AgglomerativeClustering** — https://scikit-learn.org/stable/modules/generated/sklearn.cluster.AgglomerativeClustering.html
   Date: 2026-11-30 · status: summary — API for Task 4: `linkage='ward'` requires Euclidean metric; no `random_state` parameter.
 
+## Potential New Sources
+
+- **Unsupervised Learning: K-Means, DBSCAN** (AI Engineering from Scratch, Phase 2)
+  https://aiengineeringfromscratch.com/learn/ml-fundamentals/unsupervised-learning
+  Date: 2026-12-11 · status: summary — builds K-Means and DBSCAN from scratch
+  in runnable Python (Pyodide), contrasting centroid partitioning with
+  density-based clustering (Tasks 2–3 companion).
+
+- **Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow (2nd Ed., 2019) — Aurélien Géron: Ch. 8 & Ch. 9**
+  https://github.com/ageron/handson-ml2
+  Date: 2026-12-15 · status: summary — Chapter 8 (*Dimensionality Reduction*,
+  pp. 219–226) covers `PCA` in Scikit-Learn (`Explained Variance Ratio`,
+  `Choosing the Right Number of Dimensions`, Task 1), and Chapter 9
+  (*Unsupervised Learning Techniques*, pp. 235–274) covers `K-Means` (inertia,
+  k-means++, elbow & silhouette analysis, Tasks 2–3), `DBSCAN`, `Other
+  Clustering Algorithms` (incl. agglomerative clustering, Task 4), and
+  `Gaussian Mixtures`.
+
 ## NotebookLM mirror
 
 - **DS-PT 3699 Unsupervised Learning**

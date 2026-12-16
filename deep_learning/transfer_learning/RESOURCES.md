@@ -185,6 +185,24 @@ A compact article contrasting the two transfer techniques by how much of the pre
 - Overfitting guards named: dropout, early stopping — both appear in the reference-fork solutions.
 - Retrieval note: fetched via the web.archive.org snapshot per the paywall chain; no login-wall content used.
 
+## Potential New Sources
+
+### Transfer Learning & Fine-Tuning — AI Engineering from Scratch (Phase 4)
+
+URL: https://aiengineeringfromscratch.com/learn/computer-vision/transfer-learning  ·  Date: 2026-12-11  ·  Status: summary
+
+Hands-on guide to reusing pretrained vision backbones—covering frozen feature extraction vs. partial/full fine-tuning, low learning rates, and layer-unfreezing trade-offs.
+
+- Practical complement to the Keras transfer-learning guide (also helps cover the mismatched intranet links).
+
+### Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow (2nd Ed., 2019) — Aurélien Géron: Ch. 11 & Ch. 14 (Transfer Learning)
+
+URL: https://github.com/ageron/handson-ml2  ·  Date: 2026-12-15  ·  Status: summary
+
+Chapter 11 covers `Reusing Pretrained Layers` and `Transfer Learning with Keras` (freezing/unfreezing layers, low learning rates, pp. 345–350); Chapter 14 covers `Using Pretrained Models from Keras` (`keras.applications`) and `Pretrained Models for Transfer Learning` (freeze-head-then-fine-tune workflow, pp. 479–483).
+
+- Textbook reference mirroring the exact two-phase Keras transfer-learning flow across Tasks 0–4.
+
 ## Quiz Hooks
 
 - Feature extraction — freeze the pretrained base, train only a new classifier on its outputs.

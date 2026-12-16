@@ -86,6 +86,51 @@ content reviewed; `gist` = destination verified but page not fetched.
 - **Losses** — https://keras.io/api/losses/ · Date: 2026-11-30 · status: summary — cross-entropy choices (Task 2).
 - **Keras Code examples** — https://keras.io/examples/ · Date: 2026-11-30 · status: summary — runnable examples gallery.
 
+## Potential New Sources
+
+- **Activation Functions — Oddly Satisfying Deep Learning from Scratch (2.1)**
+  https://pythonandml.github.io/dlbook/content/multilayer_perceptrons/activation.html
+  Date: 2026-12-11 · status: summary — Linear, Sigmoid, Tanh, ReLU, PReLU, and
+  Softmax explained with plots, derivatives, and Python implementations.
+
+- **Numerical example Forward and Back pass — Oddly Satisfying Deep Learning from Scratch (2.12)**
+  https://pythonandml.github.io/dlbook/content/multilayer_perceptrons/numerical_example_forward_backward_propagation.html
+  Date: 2026-12-11 · status: summary — concrete step-by-step numerical
+  walkthrough of forward prop, loss, backpropagation, and weight updates
+  verified in Python.
+
+- **MLP model using Tensorflow - Keras — Oddly Satisfying Deep Learning from Scratch (2.16)**
+  https://pythonandml.github.io/dlbook/content/multilayer_perceptrons/mlp_keras.html
+  Date: 2026-12-11 · status: summary — compact end-to-end `tf.keras` MLP build
+  covering preprocessing, Sequential architecture, compile, fit, and
+  evaluation (Tasks 0–4 companion).
+
+- **The Perceptron & Multi-Layer Networks** (AI Engineering from Scratch, Phase 3)
+  https://aiengineeringfromscratch.com/learn/deep-learning-core/the-perceptron
+  https://aiengineeringfromscratch.com/learn/deep-learning-core/multi-layer-networks
+  Date: 2026-12-11 · status: summary — builds single neurons and stacked
+  forward passes from scratch in runnable Python to ground Keras's `Dense`
+  layers.
+
+- **Backpropagation from Scratch** (AI Engineering from Scratch, Phase 3)
+  https://aiengineeringfromscratch.com/learn/deep-learning-core/backpropagation
+  Date: 2026-12-11 · status: summary — interactive Python derivation of the
+  chain-rule backward pass behind `model.fit()`.
+
+- **Debugging Neural Networks** (AI Engineering from Scratch, Phase 3)
+  https://aiengineeringfromscratch.com/learn/deep-learning-core/debugging-neural-networks
+  Date: 2026-12-11 · status: summary — practical checklist for catching
+  silent training failures (shapes, loss scaling, overfitting a single batch).
+
+- **Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow (2nd Ed., 2019) — Aurélien Géron: Ch. 10**
+  https://github.com/ageron/handson-ml2
+  Date: 2026-12-15 · status: summary — Chapter 10 (*Introduction to Artificial
+  Neural Networks with Keras*, pp. 279–327) covers `The Perceptron`, `The
+  Multilayer Perceptron and Backpropagation`, `Building an Image Classifier
+  Using the Sequential API`, `Building Complex Models Using the Functional
+  API`, `Saving and Restoring a Model`, `Using Callbacks`, and `Using
+  TensorBoard for Visualization`—mirroring Tasks 0–9 directly.
+
 ## NotebookLM mirror
 
 - **DS-PT 3507 Intro Deep Learning with Keras**

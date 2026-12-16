@@ -143,6 +143,40 @@ but page not fetched; `paywall-risk` = free access unreliable.
 - **Plot different SVM classifiers in the iris dataset** — https://scikit-learn.org/stable/auto_examples/svm/plot_iris_svc.html
   Date: 2026-11-30 · status: summary — decision-region plotting reference.
 
+## Potential New Sources
+
+- **Performance Metrics for ML and DL models — Oddly Satisfying Deep Learning from Scratch (1.2)**
+  https://pythonandml.github.io/dlbook/content/preliminaries/performance_metrics.html
+  Date: 2026-12-11 · status: summary — comprehensive Python-backed guide to
+  regression metrics (MSE, RMSE, MAE, R²) and classification metrics
+  (confusion matrix, precision, recall, F1, ROC-AUC), aligning with Tasks 1
+  and 5.
+
+- **Linear Regression from Scratch** (AI Engineering from Scratch, Phase 2)
+  https://aiengineeringfromscratch.com/learn/ml-fundamentals/linear-regression
+  Date: 2026-12-11 · status: summary — derives OLS, gradient descent, and
+  regularized linear regression from scratch in runnable Python (Tasks 0–3).
+
+- **Logistic Regression & Classification** (AI Engineering from Scratch, Phase 2)
+  https://aiengineeringfromscratch.com/learn/ml-fundamentals/logistic-regression
+  Date: 2026-12-11 · status: summary — sigmoid probability modeling, log-loss,
+  and decision boundaries from scratch in Python (Task 5).
+
+- **Support Vector Machines** (AI Engineering from Scratch, Phase 2)
+  https://aiengineeringfromscratch.com/learn/ml-fundamentals/support-vector-machines
+  Date: 2026-12-11 · status: summary — maximum-margin hyperplanes, hinge
+  loss, and kernel trick explained with runnable Python code (Task 6).
+
+- **Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow (2nd Ed., 2019) — Aurélien Géron: Ch. 3, Ch. 4 & Ch. 5**
+  https://github.com/ageron/handson-ml2
+  Date: 2026-12-15 · status: summary — Chapter 3 covers classification
+  `Performance Measures` (Confusion Matrix, Precision/Recall, ROC, pp. 88–100);
+  Chapter 4 (*Training Models*, pp. 111–152) covers `Linear Regression`,
+  `Regularized Linear Models` (`Ridge`, `Lasso`, `Elastic Net`, pp. 134–141),
+  and `Logistic Regression` / `Softmax Regression` (pp. 142–151); Chapter 5
+  (*Support Vector Machines*, pp. 153–174; Appendix C pp. 761–764) covers
+  linear, soft-margin, and kernelized SVMs (Tasks 0–6).
+
 ## NotebookLM mirror
 
 - **DS-PT 3548 Linear Models**

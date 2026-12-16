@@ -227,6 +227,50 @@ auto-captions.
   bridging the CNN chapters to end-to-end pipelines and deployment notes;
   not yet vetted for intranet use.
 
+- **Convolutional layers — Oddly Satisfying Deep Learning from Scratch (3.2.1)**
+  https://pythonandml.github.io/dlbook/content/convolutional_neural_networks/convolutional_layers.html
+  Date: 2026-12-11
+  Visual walkthrough with 14 diagrams covering convolution vs.
+  cross-correlation, padding, strides, and multi-channel filters—reinforces
+  the Core CNN geometry.
+- **CNN model using Tensorflow - Keras — Oddly Satisfying Deep Learning from Scratch (3.5)**
+  https://pythonandml.github.io/dlbook/content/convolutional_neural_networks/cnn_keras.html
+  Date: 2026-12-11
+  Compact end-to-end `tf.keras` CNN implementation (preprocessing, `Conv2D`,
+  pooling, dense head, training and evaluation).
+- **State of the art CNN models — Oddly Satisfying Deep Learning from Scratch (3.6)**
+  https://pythonandml.github.io/dlbook/content/convolutional_neural_networks/cnn_state_of_the_art.html
+  Date: 2026-12-11
+  Diagram-rich overview of LeNet-5, AlexNet, VGG-16, Inception V1 (GoogLeNet),
+  and ResNet-50, tracing how architectural milestones solved depth and
+  compute bottlenecks.
+
+- **Convolutions from Scratch — AI Engineering from Scratch (Phase 4)**
+  https://aiengineeringfromscratch.com/learn/computer-vision/convolutions-from-scratch
+  Date: 2026-12-11
+  Interactive in-browser Python lesson framing 2-D convolution as a sliding
+  weight-shared dense layer (receptive fields, padding, strides, channels).
+- **CNNs: LeNet to ResNet — AI Engineering from Scratch (Phase 4)**
+  https://aiengineeringfromscratch.com/learn/computer-vision/cnns-lenet-to-resnet
+  Date: 2026-12-11
+  Traces the architectural lineage from LeNet and VGG through Inception and
+  ResNet skip connections with runnable Python implementations.
+- **Vision Transformers (ViT) — AI Engineering from Scratch (Phase 4)**
+  https://aiengineeringfromscratch.com/learn/computer-vision/vision-transformers
+  Date: 2026-12-11
+  Shows how patching images into token sequences bridges CNN backbones into
+  modern transformer-based vision architectures.
+
+- **Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow (2nd Ed., 2019) — Aurélien Géron: Ch. 14 (Core & Deep CNNs)**
+  https://github.com/ageron/handson-ml2
+  Date: 2026-12-15
+  Pinpoint chapter reference accompanying the book-level NotebookLM entry above:
+  Chapter 14 (*Deep Computer Vision Using Convolutional Neural Networks*,
+  pp. 445–479) covers `Convolutional Layers`, `Pooling Layers`, `CNN
+  Architectures` (`LeNet-5`, `AlexNet`, `GoogLeNet`, `VGGNet`, `ResNet`,
+  `Xception`, `SENet`), and `Implementing a ResNet-34 CNN Using Keras`
+  (pp. 478–479).
+
 ## NotebookLM mirror
 
 - **DS-PT 3675 CV Architectures**

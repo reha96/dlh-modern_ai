@@ -90,6 +90,52 @@ one sentence. Status markers: `summary` = page content reviewed;
   by every task main: 5,114 rows (4,506 ham / 608 spam), tab-separated
   `label<TAB>message`, CRLF line endings.
 
+## Potential New Sources
+
+- **Traditional Word Embeddings — Oddly Satisfying Deep Learning from Scratch (4.1)**
+  https://pythonandml.github.io/dlbook/content/word_embeddings/traditional_word_embeddings.html
+  Date: 2026-12-11 · status: summary — one-hot vectors, Bag-of-Words,
+  co-occurrence matrices, N-grams, and from-scratch TF-IDF in Python
+  (Tasks 6, 9, 10).
+
+- **Word2Vec — Oddly Satisfying Deep Learning from Scratch (4.2.1)**
+  https://pythonandml.github.io/dlbook/content/word_embeddings/word2vec.html
+  Date: 2026-12-11 · status: summary — illustrated CBOW and Skip-Gram
+  walkthrough with word analogies and `gensim` Python code (Task 11).
+
+- **FastText — Oddly Satisfying Deep Learning from Scratch (4.2.3)**
+  https://pythonandml.github.io/dlbook/content/word_embeddings/fasttext.html
+  Date: 2026-12-11 · status: summary — subword character n-gram embeddings
+  with `gensim` Python examples and official CLI usage (Task 12).
+
+- **Text Processing: Tokenization, Stemming, Lemmatization** (AI Engineering from Scratch, Phase 5)
+  https://aiengineeringfromscratch.com/learn/nlp-foundations-to-advanced/text-processing
+  Date: 2026-12-11 · status: summary — runnable Python walkthrough of
+  cleaning, tokenization, stemming, and lemmatization (Tasks 1–5).
+
+- **Bag of Words, TF-IDF & Text Representation** (AI Engineering from Scratch, Phase 5)
+  https://aiengineeringfromscratch.com/learn/nlp-foundations-to-advanced/bag-of-words-tfidf
+  Date: 2026-12-11 · status: summary — from-scratch Python BoW and TF-IDF
+  with practical guidance on when sparse features still shine (Tasks 9–10).
+
+- **Word Embeddings: Word2Vec from Scratch** (AI Engineering from Scratch, Phase 5)
+  https://aiengineeringfromscratch.com/learn/nlp-foundations-to-advanced/word-embeddings-word2vec
+  Date: 2026-12-11 · status: summary — interactive Python Word2Vec lesson
+  (CBOW, Skip-Gram, negative sampling) complementing Task 11.
+
+- **GloVe, FastText & Subword Embeddings** (AI Engineering from Scratch, Phase 5)
+  https://aiengineeringfromscratch.com/learn/nlp-foundations-to-advanced/glove-fasttext-subword
+  Date: 2026-12-11 · status: summary — subword n-gram composition and OOV
+  handling complementing Task 12.
+
+- **Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow (2nd Ed., 2019) — Aurélien Géron: Ch. 3 & Ch. 16**
+  https://github.com/ageron/handson-ml2
+  Date: 2026-12-15 · status: summary — Chapter 3 covers classification
+  `Performance Measures` (Confusion Matrix, Precision/Recall, ROC, pp. 88–100)
+  for imbalanced text classification; Chapter 16 covers `Sentiment Analysis`,
+  `Masking`, and `Reusing Pretrained Embeddings` in TensorFlow/Keras
+  (pp. 534–542).
+
 ## NotebookLM mirror
 
 - **DS-PT 3603 Introduction to NLP**

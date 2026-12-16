@@ -113,6 +113,29 @@ unreliable.
 - **lightgbm.LGBMClassifier** — https://lightgbm.readthedocs.io/en/latest/pythonapi/lightgbm.LGBMClassifier.html
   Date: 2026-11-30 · status: summary — Task 11's second boosting library.
 
+## Potential New Sources
+
+- **Decision Trees & Random Forests** (AI Engineering from Scratch, Phase 2)
+  https://aiengineeringfromscratch.com/learn/ml-fundamentals/decision-trees
+  Date: 2026-12-11 · status: summary — builds decision tree splits (Gini /
+  entropy) and bagged random forests from scratch in runnable Python
+  (Tasks 0–4, 9–10).
+
+- **Ensemble Methods: Boosting, Bagging, Stacking** (AI Engineering from Scratch, Phase 2)
+  https://aiengineeringfromscratch.com/learn/ml-fundamentals/ensemble-methods
+  Date: 2026-12-11 · status: summary — contrasts bagging, boosting (AdaBoost /
+  gradient boosting), and stacking with runnable Python code (Task 11).
+
+- **Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow (2nd Ed., 2019) — Aurélien Géron: Ch. 6 & Ch. 7**
+  https://github.com/ageron/handson-ml2
+  Date: 2026-12-15 · status: summary — Chapter 6 (*Decision Trees*,
+  pp. 175–188) covers CART, `Gini Impurity or Entropy?`, `Regularization
+  Hyperparameters` (pruning controls), and regression trees (Tasks 0–8).
+  Chapter 7 (*Ensemble Learning and Random Forests*, pp. 189–212) covers
+  `Bagging and Pasting`, `Out-of-Bag Evaluation`, `Random Forests`,
+  `Extra-Trees`, `Feature Importance`, `Boosting` (`AdaBoost` & `Gradient
+  Boosting`), and `Stacking` (Tasks 9–11).
+
 ## NotebookLM mirror
 
 - **DS-PT 3524 Tree-Based Models**

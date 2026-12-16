@@ -107,6 +107,30 @@ content reviewed; `gist` = destination verified but page not fetched;
 - **sklearn.model_selection** — https://scikit-learn.org/stable/api/sklearn.model_selection.html
   Date: 2026-11-30 · status: summary — `train_test_split` with stratify (Task 17).
 
+## Potential New Sources
+
+- **Data Preprocessing — Oddly Satisfying Deep Learning from Scratch (1.1)**
+  https://pythonandml.github.io/dlbook/content/preliminaries/data_preprocessing.html
+  Date: 2026-12-11 · status: summary — hands-on Python walkthrough of feature
+  scaling (min-max, standardization) and categorical encoding (label/one-hot)
+  with worked code, aligning with Tasks 14–16.
+
+- **Feature Engineering & Selection** (AI Engineering from Scratch, Phase 2)
+  https://aiengineeringfromscratch.com/learn/ml-fundamentals/feature-engineering
+  Date: 2026-12-11 · status: summary — hands-on Python lesson on crafting,
+  transforming, and selecting tabular features prior to modeling (Tasks
+  14–16 companion).
+
+- **Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow (2nd Ed., 2019) — Aurélien Géron: Ch. 2**
+  https://github.com/ageron/handson-ml2
+  Date: 2026-12-15 · status: summary — Chapter 2 (*End-to-End Machine Learning
+  Project*, pp. 47–72) walks through `Take a Quick Look at the Data Structure`,
+  `Create a Test Set` (stratified splitting), `Discover and Visualize the Data`
+  (histograms, scatter plots, correlations, attribute combinations), and
+  `Prepare the Data for Machine Learning Algorithms` (`Data Cleaning`,
+  `Handling Text and Categorical Attributes`, `Feature Scaling`,
+  `Transformation Pipelines`)—directly mirroring Tasks 0–17.
+
 ## NotebookLM mirror
 
 - **DS-PT 3556 Data Prep and Viz**

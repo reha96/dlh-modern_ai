@@ -408,6 +408,34 @@ Auth-gated download for the segmentation tasks; organize unzipped
 contents under `datasets/segmentation/`. Inspect shapes/keys locally
 after download; no summary applicable.
 
+## Potential New Sources
+
+### Object Detection — YOLO from Scratch — AI Engineering from Scratch (Phase 4)
+
+URL: https://aiengineeringfromscratch.com/learn/computer-vision/object-detection-yolo  ·  Date: 2026-12-11  ·  Status: summary
+
+Walks through single-shot object detection (grid predictions, bounding-box regression, IoU, and non-max suppression) with runnable Python code—a strong conceptual companion to the Ultralytics YOLO tasks.
+
+### Semantic Segmentation — U-Net — AI Engineering from Scratch (Phase 4)
+
+URL: https://aiengineeringfromscratch.com/learn/computer-vision/semantic-segmentation-unet  ·  Date: 2026-12-11  ·  Status: summary
+
+Covers pixel-level semantic segmentation via U-Net's encoder–decoder skip architecture and mask IoU evaluation.
+
+### Instance Segmentation — Mask R-CNN — AI Engineering from Scratch (Phase 4)
+
+URL: https://aiengineeringfromscratch.com/learn/computer-vision/instance-segmentation-mask-rcnn  ·  Date: 2026-12-11  ·  Status: summary
+
+Explains instance segmentation by adding a per-instance mask branch and RoIAlign to region-based detectors.
+
+### Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow (2nd Ed., 2019) — Aurélien Géron: Ch. 14 (Detection & Segmentation)
+
+URL: https://github.com/ageron/handson-ml2  ·  Date: 2026-12-15  ·  Status: summary
+
+Chapter 14 (*Deep Computer Vision Using Convolutional Neural Networks*, pp. 483–495) covers `Classification and Localization` (pp. 483–485), `Object Detection` (sliding windows, IoU, non-max suppression, mAP, pp. 485–487), `Fully Convolutional Networks` (pp. 487–489), `You Only Look Once (YOLO)` (pp. 489–492), and `Semantic Segmentation` (transposed convolutions / skip links, pp. 492–495).
+
+- Directly covers the detection and segmentation theory (IoU, NMS, mAP, YOLO, FCN/segmentation) behind this project.
+
 ## Quiz Hooks
 
 - IoU — overlap/union in [0,1]; threshold turns detections into TP/FP.

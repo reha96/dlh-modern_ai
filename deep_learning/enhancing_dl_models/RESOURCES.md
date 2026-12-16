@@ -81,6 +81,58 @@ destination verified but page not fetched.
 - **HyperParameters** — https://keras.io/keras_tuner/api/hyperparameters/ · Date: 2026-12-03 · status: summary — `hp.Int`/`hp.Choice` registration (Task 8).
 - **The Tuner classes in KerasTuner** — https://keras.io/keras_tuner/api/tuners/ · Date: 2026-12-03 · status: summary — Hyperband/RandomSearch/BayesianOptimization (Task 9).
 
+## Potential New Sources
+
+- **Gradient Descent — Oddly Satisfying Deep Learning from Scratch (2.8)**
+  https://pythonandml.github.io/dlbook/content/multilayer_perceptrons/gradient_descent.html
+  Date: 2026-12-11 · status: summary — concise side-by-side equations for
+  mini-batch GD, momentum, RMSProp, Adam, and learning rate decay (Tasks 0–3).
+
+- **Regularization — Oddly Satisfying Deep Learning from Scratch (2.9)**
+  https://pythonandml.github.io/dlbook/content/multilayer_perceptrons/regularization.html
+  Date: 2026-12-11 · status: summary — bias–variance diagnostics and L2
+  regularization cost/gradient mechanics (Task 5).
+
+- **Dropout regularization — Oddly Satisfying Deep Learning from Scratch (2.10)**
+  https://pythonandml.github.io/dlbook/content/multilayer_perceptrons/dropout.html
+  Date: 2026-12-11 · status: summary — forward and backward mechanics of
+  inverted dropout with short Python snippets (Task 6).
+
+- **Batch Normalization — Oddly Satisfying Deep Learning from Scratch (2.11)**
+  https://pythonandml.github.io/dlbook/content/multilayer_perceptrons/batch_normalization.html
+  Date: 2026-12-11 · status: summary — forward normalization, learnable scale
+  and shift (`γ`, `β`), and full backward pass with runnable Python code.
+
+- **Optimizers: SGD, Momentum, Adam, AdamW** (AI Engineering from Scratch, Phase 3)
+  https://aiengineeringfromscratch.com/learn/deep-learning-core/optimizers
+  Date: 2026-12-11 · status: summary — runnable Python implementations
+  comparing SGD, Momentum, RMSProp, Adam, and AdamW (Tasks 0–2).
+
+- **Learning Rate Schedules & Warmup** (AI Engineering from Scratch, Phase 3)
+  https://aiengineeringfromscratch.com/learn/deep-learning-core/learning-rate-schedules
+  Date: 2026-12-11 · status: summary — step, exponential, cosine, and warmup
+  schedules with runnable Python plots (Task 3).
+
+- **Regularization: Dropout, Weight Decay, BatchNorm** (AI Engineering from Scratch, Phase 3)
+  https://aiengineeringfromscratch.com/learn/deep-learning-core/regularization
+  Date: 2026-12-11 · status: summary — hands-on Python comparison of weight
+  decay, inverted dropout, and batch normalization (Tasks 5–6).
+
+- **Hyperparameter Tuning** (AI Engineering from Scratch, Phase 2)
+  https://aiengineeringfromscratch.com/learn/ml-fundamentals/hyperparameter-tuning
+  Date: 2026-12-11 · status: summary — grid, random, and Bayesian search
+  strategies complementing KerasTuner (Tasks 8–10).
+
+- **Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow (2nd Ed., 2019) — Aurélien Géron: Ch. 10 & Ch. 11**
+  https://github.com/ageron/handson-ml2
+  Date: 2026-12-15 · status: summary — Chapter 10 covers `Fine-Tuning Neural
+  Network Hyperparameters` (pp. 320–327, Tasks 8–10); Chapter 11 (*Training
+  Deep Neural Networks*, pp. 331–373) covers `Glorot and He Initialization`
+  (Task 4), `Batch Normalization`, `Faster Optimizers` (Momentum, Nesterov,
+  RMSProp, Adam, Tasks 0–2), `Learning Rate Scheduling` (Task 3), and
+  `Avoiding Overfitting Through Regularization` (ℓ1/ℓ2, Dropout, Early
+  Stopping, Tasks 5–7).
+
 ## NotebookLM mirror
 
 - **DS-PT 3508 Enhancing Deep Learning Models**

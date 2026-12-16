@@ -152,6 +152,47 @@ verified but page not fetched.
 Local validation in `llm-venv` matched the checker's expected model
 outputs byte-exactly (RoBERTa logits and top-k predictions).
 
+## Potential New Sources
+
+- **Tokenizers: BPE, WordPiece, SentencePiece** (AI Engineering from Scratch, Phase 10)
+  https://aiengineeringfromscratch.com/learn/llms-from-scratch/tokenizers
+  Date: 2026-12-11 · status: summary — builds subword tokenization from
+  scratch in Python (Tasks 1–2).
+
+- **BERT — Masked Language Modeling** (AI Engineering from Scratch, Phase 7)
+  https://aiengineeringfromscratch.com/learn/transformers-deep-dive/bert-masked-language-modeling
+  Date: 2026-12-11 · status: summary — bidirectional MLM pretraining behind
+  RoBERTa fill-mask (Tasks 0–5).
+
+- **GPT — Causal Language Modeling** (AI Engineering from Scratch, Phase 7)
+  https://aiengineeringfromscratch.com/learn/transformers-deep-dive/gpt-causal-language-modeling
+  Date: 2026-12-11 · status: summary — causal masking and autoregressive
+  generation behind GPT-2/DistilGPT2 (Task 7).
+
+- **Vision Transformers (ViT) & Vision-Language Models** (AI Engineering from Scratch, Phase 4)
+  https://aiengineeringfromscratch.com/learn/computer-vision/vision-transformers
+  https://aiengineeringfromscratch.com/learn/computer-vision/vision-language-models
+  Date: 2026-12-11 · status: summary — patch-based ViT classification
+  (Task 8) and ViT–MLP–LLM multimodal architectures (Task 9).
+
+- **Prompt Engineering: Techniques & Patterns** (AI Engineering from Scratch, Phase 11)
+  https://aiengineeringfromscratch.com/learn/llm-engineering/prompt-engineering
+  Date: 2026-12-11 · status: summary — structured prompting patterns and
+  practical guidance for steering generative models.
+
+- **RAG: Retrieval-Augmented Generation** (AI Engineering from Scratch, Phase 11)
+  https://aiengineeringfromscratch.com/learn/llm-engineering/rag
+  Date: 2026-12-11 · status: summary — end-to-end retrieval-augmented
+  generation walkthrough bridging LLMs into downstream apps.
+
+- **Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow (2nd Ed., 2019) — Aurélien Géron: Ch. 16 (Transformers & Pretrained LMs)**
+  https://github.com/ageron/handson-ml2
+  Date: 2026-12-15 · status: summary — Chapter 16 (*Natural Language
+  Processing with RNNs and Attention*, pp. 549–565) covers `Attention
+  Mechanisms`, `Attention Is All You Need: The Transformer Architecture`, and
+  `Recent Innovations in Language Models` (ELMo, ULMFiT, GPT, BERT),
+  grounding the encoder/decoder Transformer architectures behind Tasks 0–7.
+
 ## NotebookLM mirror
 
 - **DS-PT 3601 Large Language Models (LLMs)**

@@ -101,6 +101,23 @@ byte-exactly for tasks 0–5 (dataset stats, tokenizer/model configs,
 tokenized examples, collator shapes, metrics dict, TrainingArguments
 fields).
 
+## Potential New Sources
+
+- **Instruction Tuning — SFT** (AI Engineering from Scratch, Phase 10)
+  https://aiengineeringfromscratch.com/learn/llms-from-scratch/instruction-tuning-sft
+  Date: 2026-12-11 · status: summary — supervised fine-tuning mechanics
+  (dataset formatting, loss masking, training loop) behind Tasks 5–6.
+
+- **Fine-Tuning with LoRA & QLoRA** (AI Engineering from Scratch, Phase 11)
+  https://aiengineeringfromscratch.com/learn/llm-engineering/fine-tuning-lora
+  Date: 2026-12-11 · status: summary — low-rank adaptation (`W + BA`), VRAM
+  budgets vs. full fine-tuning, and 4-bit QLoRA with runnable Python code.
+
+- **DPO — Direct Preference Optimization** (AI Engineering from Scratch, Phase 10)
+  https://aiengineeringfromscratch.com/learn/llms-from-scratch/dpo
+  Date: 2026-12-11 · status: summary — modern preference alignment without a
+  separate reward model or PPO loop, contrasting with RLHF.
+
 ## NotebookLM mirror
 
 - **DS-PT 3689 Fine-Tuning Large Language Models**
